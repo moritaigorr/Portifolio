@@ -1,16 +1,14 @@
-import Image from "next/image";
 import Link from "next/link";
 import { SiteNav } from "@/components/site-nav";
 import { ContactCards } from "@/components/contact-cards";
-import { TechnologyStack } from "@/components/technology-stack";
 import { ExperienceSection } from "@/components/experience-page";
 import { locales } from "@/data/locales";
-import { getPortfolioPath, projects, type Locale } from "@/data/portfolio";
+import { type Locale } from "@/data/portfolio";
 
 const location = "Sorocaba, SP";
 
 export function PortfolioHome({ locale }: { locale: Locale }) {
-  const { nav, hero, work, experience, contact, projects: projectCopy } = locales[locale];
+  const { nav, hero, experience, contact } = locales[locale];
 
   return (
     <main>
@@ -31,64 +29,8 @@ export function PortfolioHome({ locale }: { locale: Locale }) {
             </div>
           </div>
           <div className="hero-bottom">
-            <Link className="hero-cta" href="#trabalhos">{hero.actionLabel}<span aria-hidden="true">↓</span></Link>
+            <Link className="hero-cta" href="#contato">{hero.actionLabel}<span aria-hidden="true">↓</span></Link>
           </div>
-        </div>
-      </section>
-
-      <section className="work-section light-surface section-pad" id="trabalhos" aria-labelledby="work-title">
-        <div className="section-heading" data-reveal>
-          <h2 id="work-title">{work.title}</h2>
-          <span className="heading-rule" aria-hidden="true" />
-        </div>
-        <div className="project-list">
-          {projects.filter((project) => !project.placeholder).map((project, index) => {
-            const copy = projectCopy[project.slug];
-            const href = getPortfolioPath(locale, project.slug);
-            const visual = (
-              <>
-                <Image
-                  src={project.image}
-                  alt={project.placeholder ? "" : work.imageAlt}
-                  fill
-                  priority={index === 0}
-                  sizes="(max-width: 760px) 100vw, 58vw"
-                  unoptimized={project.slug === "superstore-eda"}
-                  className="project-image"
-                />
-                {!project.placeholder && <span className="visual-mark mono">{work.visualLabel} / {project.number}</span>}
-                {project.placeholder && (
-                  <svg className="placeholder-lock" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <rect x="4.5" y="10" width="15" height="10" rx="2" />
-                    <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v2" />
-                  </svg>
-                )}
-              </>
-            );
-
-            return (
-              <article className={`project-row${index % 2 ? " project-row-reverse" : ""}`} key={project.slug} data-reveal>
-                {project.placeholder ? (
-                  <div className="project-visual project-visual-placeholder" aria-hidden="true">{visual}</div>
-                ) : (
-                  <Link className="project-visual" href={href} aria-label={`${work.detailsLink}: ${copy.title}`}>
-                    {visual}
-                  </Link>
-                )}
-                <div className="project-copy">
-                  <p className="project-meta mono">{copy.category}<span>/</span>{copy.organization}</p>
-                  <h3>{copy.title}</h3>
-                  <TechnologyStack stack={project.stack} />
-                  <p className="project-description">{copy.description}</p>
-                  {!project.placeholder && (
-                    <Link className="text-link" href={href}>
-                      {work.detailsLink} <span aria-hidden="true">↗</span>
-                    </Link>
-                  )}
-                </div>
-              </article>
-            );
-          })}
         </div>
       </section>
 

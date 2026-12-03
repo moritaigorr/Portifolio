@@ -102,7 +102,7 @@ export const locales: Record<Locale, LocaleContent> = {
   pt: {
     lang: "pt-BR",
     openGraphLocale: "pt_BR",
-    metadataTitle: "Igor Morita Silva — Engenheiro de Software",
+    metadataTitle: "IgorMorita-Portifolio",
     metadataDescription: "Portfólio de Igor Morita Silva, Engenheiro de Software com experiência em Java, Spring Boot, Python, FastAPI, React e TypeScript.",
     openGraphDescription: "APIs, aplicações corporativas e analytics com Java, Spring Boot, Python, FastAPI e React.",
     nav: {
@@ -113,7 +113,6 @@ export const locales: Record<Locale, LocaleContent> = {
       close: "Fechar",
       links: {
         inicio: "Início",
-        trabalhos: "Projetos",
         experiencia: "Experiência",
         habilidades: "Habilidades",
         contato: "Contato",
@@ -121,7 +120,7 @@ export const locales: Record<Locale, LocaleContent> = {
     },
     hero: {
       role: "Engenheiro de Software",
-      actionLabel: "Ver projetos",
+      actionLabel: "Entre em contato",
     },
     work: {
       title: "Projetos",
@@ -239,7 +238,7 @@ export const locales: Record<Locale, LocaleContent> = {
   en: {
     lang: "en",
     openGraphLocale: "en_US",
-    metadataTitle: "Igor Morita Silva — Software Engineer",
+    metadataTitle: "IgorMorita-Portifolio",
     metadataDescription: "Portfolio of Igor Morita Silva, a software engineer with experience in Java, Spring Boot, Python, FastAPI, React, and TypeScript.",
     openGraphDescription: "APIs, enterprise applications, and analytics with Java, Spring Boot, Python, FastAPI, and React.",
     nav: {
@@ -250,7 +249,6 @@ export const locales: Record<Locale, LocaleContent> = {
       close: "Close",
       links: {
         inicio: "Home",
-        trabalhos: "Projects",
         experiencia: "Experience",
         habilidades: "Skills",
         contato: "Contact",
@@ -258,7 +256,7 @@ export const locales: Record<Locale, LocaleContent> = {
     },
     hero: {
       role: "Software Engineer",
-      actionLabel: "View projects",
+      actionLabel: "Get in touch",
     },
     work: {
       title: "Projects",
