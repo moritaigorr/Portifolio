@@ -203,16 +203,6 @@ export const locales: Record<Locale, LocaleContent> = {
       labels: { context: "Contexto", challenge: "Desafio", approach: "Abordagem", learning: "Aprendizado" },
     },
     projects: {
-      "superstore-eda": {
-        title: "FlowPay",
-        category: "Projeto pessoal · simulação de pagamentos",
-        organization: "GitHub",
-        description: "O FlowPay simula um fluxo de pagamentos de ponta a ponta. O painel React acompanha as operações, enquanto uma API Java cuida de tentativas repetidas e mudanças concorrentes com segurança. Funciona com dados fictícios: não movimenta dinheiro nem se conecta a bancos ou processadores.",
-        context: "Simulação local de um fluxo de pagamentos em um workspace com dados sintéticos.",
-        challenge: "Resistir a retries, concorrência e acesso cruzado sem duplicar ou corromper operações.",
-        approach: "Monólito modular Java/Spring Boot, transações PostgreSQL e painel React/TypeScript com sessão server-side.",
-        learning: "Garantias, evidências locais e limites da simulação estão detalhados abaixo; não há implantação pública.",
-      },
       "gestao-de-tickets": {
         title: "Em breve",
         category: "Portfólio",
@@ -339,16 +329,6 @@ export const locales: Record<Locale, LocaleContent> = {
       labels: { context: "Context", challenge: "Challenge", approach: "Approach", learning: "What I learned" },
     },
     projects: {
-      "superstore-eda": {
-        title: "FlowPay",
-        category: "Personal project · payment simulation",
-        organization: "GitHub",
-        description: "FlowPay simulates an end-to-end payment workflow. A React dashboard follows each operation while a Java API handles retries and concurrent state changes safely. It uses synthetic data: it does not move money or connect to banks or payment processors.",
-        context: "A local simulation of a payment workflow in a workspace with synthetic data.",
-        challenge: "Withstand retries, concurrency, and cross-tenant access without duplicating or corrupting operations.",
-        approach: "A modular Java/Spring Boot monolith, PostgreSQL transactions, and a React/TypeScript dashboard with server-side sessions.",
-        learning: "Guarantees, local evidence, and demo limits are detailed below; there is no public deployment.",
-      },
       "gestao-de-tickets": {
         title: "Coming soon",
         category: "Portfolio",
